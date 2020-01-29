@@ -8,9 +8,9 @@ Topics discussed:
      * We all agreed on WhatsApp
 * Discussed about everyone's strengths (related to programming)
      * Neerujah - Already has experiences working with GitHub; Strong on the frontend
-     * Amine - Strong the backend
-     * Yassaman - Learning right now HTML, CSS, JavaScript and Python, therefore her memory is still fresh on the subject.
-     * Zubair - Strong and prefers to work on the backend
+     * Amine - Strong on the backend
+     * Yasaman - Learning right now HTML, CSS, JavaScript and Python, therefore her memory is still fresh on the subject.
+     * Mohamed - Strong and prefers to work on the backend
      * Amneet - Can work on both the backend and frontend
      * Vithura - Prefers to work on the frontend. However, also ready to learn the backend.
 * Discussed the language and platform that we plan to use for the project 
@@ -20,8 +20,8 @@ Topics discussed:
      * JavaScript
      * Bootstrap
 * Split roles for frontend and backend teams
-     * Frontend: Neerujah, Yassaman, Vithura
-     * Backend: Amine, Zubair, Amneet
+     * Frontend: Neerujah, Yasaman , Vithura
+     * Backend: Amine, Mohamed, Amneet
 * Set up GitHub
      * Everyone created (or used existing) GitHub accounts and set up a common page for the group
 * Goals to be achieved for the next meeting
@@ -30,3 +30,13 @@ Topics discussed:
      * Think on what to write on the readme page
 * Decide on future mandatory meetings (where everyone would be available)
      * We scheduled all Wednesdays to work as a team (until February 12th) from 3PM until 6PM.
+
+
+### **Meeting #2 - January 29 2020 at 3:00PM:**
+
+Topics discussed: 
+* Test GitHub
+     * We all worked tried to try to pull and push files on GitHub (for practices purposes) in order to make sure that 
+       everyone was comfortable using GitHub with the command prompt.
+     * We created various branches to later try to merge them (for testing purposes).
+* We started to create the readme page (not completed yet).
