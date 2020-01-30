@@ -32,6 +32,8 @@ Topics discussed:
      * We scheduled all Wednesdays to work as a team (until February 12th) from 3PM until 6PM.
 
 
+***
+
 ### **Meeting #2 - January 29 2020 at 3:00PM:**
 
 Topics discussed: 
